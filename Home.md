@@ -11,3 +11,4 @@
 ## Índice
 
 1. [Introducción](./Introducción)
+1. [Solución Propuesta](./Solución Propuesta)
