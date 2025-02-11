@@ -13,3 +13,5 @@
 1. [Introducción](./Introducción)
 2. [Solución Propuesta](./Solución-propuesta)
 3. [Desarrollo e Implementación](./Desarrollo-e-Implementación)  
+4. [Pruebas](./Pruebas)
+5. [Conclusiones, retos y trabajo futuro](./Conclusiones,-retos-y-trabajo-futuro)
