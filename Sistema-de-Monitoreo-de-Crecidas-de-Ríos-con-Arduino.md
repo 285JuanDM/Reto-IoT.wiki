@@ -1,5 +1,3 @@
-# Sistema de Monitoreo de Crecidas de Ríos con Arduino
-
 ## Resumen general
 
 El proyecto presenta el prototipo de un **sistema para la detección temprana de crecidas de ríos** en Colombia. Se utilizó **Arduino** como el microcontrolador principal, que recibe los datos de los sensores y ejecuta los actuadores. El sistema mide el nivel del agua y cuando detecte una crecida en el nivel del agua, genera alertas visuales y sonoras. También se construyo una maqueta para simular un entorno monitoreo de crecidas, permitiendo evaluar el desempeño del sistema.
