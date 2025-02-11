@@ -37,4 +37,4 @@ La Wiki estará dividida en las siguientes secciones:
 7. **Referencias**.  
 8. **Anexos**.  
 
-[Volver al home](./Home)
+[Volver al Home](./Home)
