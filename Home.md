@@ -8,7 +8,7 @@
 | Santiago Andrés Araque| [GitHub](https://github.com/SantiagoAral) |
 | Juan David Moreno     | [GitHub](https://github.com/285JuanDM)  |
 
-## Índice
+## 📑 Índice
 
 1. [Introducción](./Introducción)
 1. [Solución Propuesta](./Solución-propuesta)
