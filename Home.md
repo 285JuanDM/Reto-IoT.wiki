@@ -1,1 +1,13 @@
-Welcome to the Reto-IoT wiki!
+# Sistema de Monitoreo de Crecidas de Ríos con Arduino
+
+## 👨‍💻 Autores  
+
+| Nombre          | Contacto              |
+|----------------|------------------------|
+| Camilo Arciniegas     | [GitHub](https://github.com/CamiloArci)  |
+| Santiago Andrés Araque| [GitHub](https://github.com/SantiagoAral) |
+| Juan David Moreno     | [GitHub](https://github.com/285JuanDM)  |
+
+## Índice
+
+1. [Introducción](./1-Introducción)
