@@ -1,4 +1,4 @@
-# 📡 Sistema de Monitoreo de Crecidas de Ríos con Arduino
+# Diseño y Validación de Conectividad en IoT 🌐🚀
 
 ## 👨‍💻 Autores  
 
